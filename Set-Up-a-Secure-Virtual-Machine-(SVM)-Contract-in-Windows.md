@@ -14,13 +14,13 @@ To begin, you’ll need the following tools installed:
 The [command line](https://writingtendencies.home.blog/2024/10/04/postman-and-swagger-a-complimentary-pairing/) is a vital component in smart contract development, allowing you to execute commands quickly and efficiently.
 
 **What you will accomplish**
-[Create a new Truffle project](https://writingtendencies.home.blog/2024/10/04/set-up-a-secure-virtual-machine-svm-contract-on-windows/#truffle-project)
-[Write a smart contract](https://writingtendencies.home.blog/2024/10/04/set-up-a-secure-virtual-machine-svm-contract-on-windows/#write)
-[Compile the contract](https://writingtendencies.home.blog/2024/10/04/set-up-a-secure-virtual-machine-svm-contract-on-windows/#compile)
-[Configure Ganache](https://writingtendencies.home.blog/2024/10/04/set-up-a-secure-virtual-machine-svm-contract-on-windows/#ganache)
-[Deploy the contract](https://writingtendencies.home.blog/2024/10/04/set-up-a-secure-virtual-machine-svm-contract-on-windows/#deploy)
-[Run migrations](https://writingtendencies.home.blog/2024/10/04/set-up-a-secure-virtual-machine-svm-contract-on-windows/#run)
-[Interact with the contract](https://writingtendencies.home.blog/2024/10/04/set-up-a-secure-virtual-machine-svm-contract-on-windows/#interact)
+* [Create a new Truffle project](https://writingtendencies.home.blog/2024/10/04/set-up-a-secure-virtual-machine-svm-contract-on-windows/#truffle-project)
+* [Write a smart contract](https://writingtendencies.home.blog/2024/10/04/set-up-a-secure-virtual-machine-svm-contract-on-windows/#write)
+* [Compile the contract](https://writingtendencies.home.blog/2024/10/04/set-up-a-secure-virtual-machine-svm-contract-on-windows/#compile)
+* [Configure Ganache](https://writingtendencies.home.blog/2024/10/04/set-up-a-secure-virtual-machine-svm-contract-on-windows/#ganache)
+* [Deploy the contract](https://writingtendencies.home.blog/2024/10/04/set-up-a-secure-virtual-machine-svm-contract-on-windows/#deploy)
+* [Run migrations](https://writingtendencies.home.blog/2024/10/04/set-up-a-secure-virtual-machine-svm-contract-on-windows/#run)
+* [Interact with the contract](https://writingtendencies.home.blog/2024/10/04/set-up-a-secure-virtual-machine-svm-contract-on-windows/#interact)
 
 **Steps**
 1. Create a new Truffle project.
