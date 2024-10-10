@@ -25,19 +25,25 @@ The [command line](https://writingtendencies.home.blog/2024/10/04/postman-and-sw
 
 **Steps**
 1. Create a new Truffle project.
+
 a. Open your command prompt or terminal.
+
 b. Enter the following to create a new directory for your project.
 `mkdir my_svm_contract`
 `cd my_svm_contract`
+
 c. Enter the following to initialize a new Truffle project.
 `truffle init`
 
 2. Write a smart contract.
+
 a. Navigate to the contracts directory.
 cd contracts
+
 b. Create a new file named MySVMContract.sol.
 This .sol file is a Solidarity file, the programming language for Ethereum.
 This file can be created in Visual Studio Code and placed in my_svm_contract/contracts.
+
 c. Open MySVMContract.sol in Visual Studio Code and write your smart contract.
 Here’s a simple example:
 
@@ -52,31 +58,40 @@ Here’s a simple example:
 `}`
 
 3. Compile the contract
+
 a. Enter the following to go to the root directory of the project.
 `cd ..`
+
 b. Compile the contract.
 `truffle compile`
 
 4. Configure Ganache
+
 a. Launch Ganache and create a new workspace.
+
 b. Identify the RPC server URL.
 The RPC server URL is generally http://127.0.0.1:7545.
 
 5. Deploy the contract
+
 a. Enter the following to create a migration file in the migrations directory.
 `touch 2_deploy_contracts.js`
 This file can be created in Visual Studio Code and saved in my_svm_contract/migrations.
+
 b. Open 2_deploy_contracts.js and add the following deployment code.
 `const MySVMContract = artifacts.require("MySVMContract");`
 `module.exports = function (deployer) {`
 `deployer.deploy(MySVMContract, "Hello, SVM!");`
 `};`
+
 c. Open truffle-config.js and add the following code under the networks section to enable Truffle to connect to Ganache.
 
 6. Run the following migration in your project root directory.
 `truffle migrate --network ganache`
 
 7. Interact with the contract.
+
 a. Enter the following to start the Truffle console.
 `truffle console --network ganache`
+
 b. Interact with your contract once you’re in the console.
