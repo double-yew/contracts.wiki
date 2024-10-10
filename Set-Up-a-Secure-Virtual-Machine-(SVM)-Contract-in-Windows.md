@@ -3,6 +3,7 @@ In the evolving landscape of blockchain technology, the development and deployme
 This guide walks you through the process of setting up a Secure Virtual Machine (SVM) contract on a Windows environment. By the end of the tutorial, you’ll have a fully functional development environment to create, compile, deploy, and interact with your smart contract.
 
 **Before you begin**
+
 Set Up the Development Environment (Windows)
 To begin, you’ll need the following tools installed:
 
